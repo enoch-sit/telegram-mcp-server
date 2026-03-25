@@ -1,0 +1,14 @@
+services:
+  telegram-mcp-server:
+    build: .
+    image: telegram-mcp-server:latest
+    container_name: telegram-mcp-server
+    environment:
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN}
+      - LOG_LEVEL=${LOG_LEVEL:-info}
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+    # stdio transport — keep stdin open
+    stdin_open: true
+    tty: false

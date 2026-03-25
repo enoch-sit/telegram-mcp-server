@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.git/
+.gitignore
+.env
+.env.*
+!.env.example
+*.log
+README.md
+coverage/
+.github/
+data/
+session/
+*.tgz
